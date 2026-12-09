@@ -191,14 +191,14 @@
 
 /obj/projectile/bullet/darkpack/vamp545mm
 	damage = 35
-	armour_penetration = 28 //40
-	exposed_wound_bonus = 5 //-10
+	armour_penetration = 28
+	exposed_wound_bonus = 5
 	wound_bonus = 10
 
 /obj/projectile/bullet/darkpack/vamp545mm/ap
 	damage = 25
-	armour_penetration = 40 //50
-	exposed_wound_bonus = 15 //-20
+	armour_penetration = 40
+	exposed_wound_bonus = 15
 	wound_bonus = 5
 
 /obj/projectile/bullet/darkpack/vamp545mm/hp
