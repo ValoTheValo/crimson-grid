@@ -173,7 +173,7 @@
 	wound_bonus = 0
 
 /obj/projectile/bullet/darkpack/vamp556mm/hp
-	damage = 40
+	damage = 35
 	armour_penetration = 10
 	exposed_wound_bonus = 20
 	wound_bonus = 15
@@ -202,7 +202,7 @@
 	wound_bonus = 5
 
 /obj/projectile/bullet/darkpack/vamp545mm/hp
-	damage = 35
+	damage = 40
 	armour_penetration = 5
 	exposed_wound_bonus = 25
 	wound_bonus = 15
