@@ -24,6 +24,8 @@
 // SMGs
 /obj/item/gun/ballistic/automatic/darkpack/uzi
 	recoil = 3
+	burst_size = 1
+	var/rof = 0.1 SECONDS //600 RPM
 
 /obj/item/gun/ballistic/automatic/darkpack/mp5
 	recoil = 2
